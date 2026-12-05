@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en" class="page">
+  <!-- prettier-ignore -->
+  @include('partials/head.html', {
+    "title": "Terms of Use — Kostiantyn Prodan",
+    "description": "Terms and conditions for using this website and its content.",
+    "robots": "index, follow",
+    "path": "terms-of-use.html"
+  })
+
+  <body class="page__body">
+    <div class="site-container">
+      @include('partials/header.html')
+      <main class="main">
+        <article class="legal">
+          <div class="container">
+            <header class="legal__header">
+              <h1 class="legal__title">Terms of Use</h1>
+              <p class="legal__updated">Last updated: November 12, 2026</p>
+            </header>
+
+            <div class="legal__content">
+              <p>
+                By using this website you agree to the terms below. If you do
+                not agree, please do not use the website.
+              </p>
+
+              <h2>1. Website content</h2>
+              <p>
+                All content on this website — texts, designs, images, code
+                samples and case studies — belongs to [Your Name] or is used
+                with the permission of the respective clients, unless stated
+                otherwise.
+              </p>
+
+              <h2>2. Permitted use</h2>
+              <ul>
+                <li>You may view and share links to pages of this website.</li>
+                <li>
+                  You may not copy, resell or present the projects shown here as
+                  your own work without written permission.
+                </li>
+              </ul>
+
+              <h2>3. Client projects</h2>
+              <p>
+                Projects in the portfolio are shown for demonstration purposes.
+                Trademarks and brands belong to their owners. Terms of any paid
+                work are agreed separately in a contract or written agreement.
+              </p>
+
+              <h2>4. External links</h2>
+              <p>
+                This website may contain links to third-party websites. I am not
+                responsible for their content or privacy practices.
+              </p>
+
+              <h2>5. Disclaimer</h2>
+              <p>
+                The website is provided “as is”. I do my best to keep the
+                information accurate, but I do not guarantee that it is complete
+                or always up to date.
+              </p>
+
+              <h2>6. Changes</h2>
+              <p>
+                These terms may be updated at any time. Continued use of the
+                website means you accept the current version.
+              </p>
+
+              <h2>7. Contact</h2>
+              <p>
+                Questions about these terms: [your email] or the
+                <a href="index.html#contact">contact form</a>.
+              </p>
+            </div>
+          </div>
+        </article>
+      </main>
+      @include('partials/footer.html')
+    </div>
+  @include('partials/contact-modal.html')
+  </body>
+</html>

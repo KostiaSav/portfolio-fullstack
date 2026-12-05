@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en" class="page">
+  <!-- prettier-ignore -->
+  @include('partials/head.html', {
+    "title": "Cookie Policy — Kostiantyn Prodan",
+    "description": "What cookies this website uses and how you can manage them.",
+    "robots": "index, follow",
+    "path": "cookie-policy.html"
+  })
+
+  <body class="page__body">
+    <div class="site-container">
+      @include('partials/header.html')
+      <main class="main">
+        <article class="legal">
+          <div class="container">
+            <header class="legal__header">
+              <h1 class="legal__title">Cookie Policy</h1>
+              <p class="legal__updated">Last updated: November 12, 2026</p>
+            </header>
+
+            <div class="legal__content">
+              <p>
+                Cookies are small text files stored in your browser. This page
+                explains which cookies this website uses and why.
+              </p>
+
+              <h2>1. Types of cookies</h2>
+              <ul>
+                <li>
+                  <strong>Essential</strong> — needed for the website to work
+                  correctly (for example, remembering your cookie choice).
+                </li>
+                <li>
+                  <strong>Analytics</strong> — help me understand how visitors
+                  use the website, e.g. [Google Analytics]. The data is
+                  aggregated and anonymous.
+                </li>
+              </ul>
+
+              <h2>2. Cookies in use</h2>
+              <div class="legal__table-wrap">
+                <table class="legal__table">
+                  <thead>
+                    <tr>
+                      <th>Name</th>
+                      <th>Provider</th>
+                      <th>Purpose</th>
+                      <th>Expires</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>cookie_consent</td>
+                      <td>This website</td>
+                      <td>Stores your cookie preferences</td>
+                      <td>12 months</td>
+                    </tr>
+                    <tr>
+                      <td>_ga</td>
+                      <td>Google Analytics</td>
+                      <td>Distinguishes unique visitors</td>
+                      <td>2 years</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <h2>3. Managing cookies</h2>
+              <p>
+                You can block or delete cookies in your browser settings. Note
+                that disabling essential cookies may affect how the website
+                works.
+              </p>
+
+              <h2>4. More information</h2>
+              <p>
+                For details on how personal data is handled, see the
+                <a href="privacy-policy.html">Privacy Policy</a>.
+              </p>
+            </div>
+          </div>
+        </article>
+      </main>
+      @include('partials/footer.html')
+    </div>
+  @include('partials/contact-modal.html')
+  </body>
+</html>

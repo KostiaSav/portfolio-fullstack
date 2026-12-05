@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en" class="page">
+  <!-- prettier-ignore -->
+  @include('partials/head.html', {
+    "title": "Coming soon — Kostiantyn Prodan",
+    "description": "This page is under construction and will be available soon.",
+    "robots": "noindex, follow",
+    "path": "coming-soon.html"
+  })
+
+  <body class="page__body">
+    <div class="site-container">
+      @include('partials/header.html')
+      <main class="main">
+        <section class="coming-soon">
+          <div class="container coming-soon__container">
+            <p class="coming-soon__status">
+              <span class="coming-soon__dot" aria-hidden="true"></span>
+              In progress
+            </p>
+
+            <h1 class="coming-soon__title">
+              This page is<br />
+              <span class="coming-soon__accent">under construction.</span>
+            </h1>
+
+            <p class="coming-soon__text">
+              I’m working on it right now. In the meantime, take a look at my
+              latest projects or get in touch directly.
+            </p>
+
+            <div class="coming-soon__actions">
+              <a class="hero__btn hero__btn--primary" href="index.html#work">View work</a>
+              <a class="hero__btn" href="#contact" data-contact-open>Get in touch</a>
+            </div>
+          </div>
+        </section>
+      </main>
+      @include('partials/footer.html')
+    </div>
+    @include('partials/contact-modal.html')
+  </body>
+</html>

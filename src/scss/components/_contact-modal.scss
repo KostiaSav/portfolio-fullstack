@@ -1,0 +1,167 @@
+.contact-modal {
+  width: calc(100% - 32px);
+  max-width: 480px;
+  max-height: calc(100% - 32px);
+  padding: 0;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 24px;
+  background: #0a0a0a;
+  color: var(--light-color);
+  overflow: auto;
+
+  &::backdrop {
+    background: rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(6px);
+  }
+
+  &[open] {
+    animation: contact-modal-in 0.3s ease-out;
+  }
+
+  &[open]::backdrop {
+    animation: contact-modal-fade 0.3s ease-out;
+  }
+}
+
+.contact-modal__inner {
+  position: relative;
+  padding: 40px;
+}
+
+.contact-modal__close {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 50%;
+  background: transparent;
+  cursor: pointer;
+  transition: border-color 0.3s;
+
+  span::before,
+  span::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 14px;
+    height: 1.5px;
+    background: var(--light-color);
+  }
+
+  span::before {
+    transform: translate(-50%, -50%) rotate(45deg);
+  }
+
+  span::after {
+    transform: translate(-50%, -50%) rotate(-45deg);
+  }
+
+  &:hover {
+    border-color: var(--light-color);
+  }
+}
+
+.contact-modal__label {
+  margin: 0 0 12px;
+  font-size: 13px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.45);
+}
+
+.contact-modal__title {
+  margin: 0 0 12px;
+  padding-right: 48px;
+  font-size: 32px;
+  font-weight: 500;
+  line-height: 1.15;
+}
+
+.contact-modal__text {
+  margin: 0 0 28px;
+  font-size: 15px;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.55);
+}
+
+.contact-modal__list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.contact-modal__link {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  font-size: 18px;
+  color: rgba(255, 255, 255, 0.75);
+  transition:
+    color 0.3s,
+    padding 0.3s;
+
+  &:hover,
+  &:focus-visible {
+    padding-left: 8px;
+    color: var(--light-color);
+  }
+}
+
+.contact-modal__arrow {
+  font-size: 18px;
+  opacity: 0.5;
+  transition:
+    transform 0.3s,
+    opacity 0.3s;
+
+  .contact-modal__link:hover & {
+    opacity: 1;
+    transform: translate(2px, -2px);
+  }
+}
+
+@keyframes contact-modal-in {
+  from {
+    opacity: 0;
+    transform: translateY(16px) scale(0.98);
+  }
+
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes contact-modal-fade {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@media (max-width: 576px) {
+  .contact-modal__inner {
+    padding: 32px 24px;
+  }
+
+  .contact-modal__title {
+    font-size: 26px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .contact-modal[open],
+  .contact-modal[open]::backdrop {
+    animation: none;
+  }
+}

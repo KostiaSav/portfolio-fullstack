@@ -1,0 +1,139 @@
+.legal {
+  padding: 80px 0 0;
+  color: var(--light-color);
+}
+
+.legal__header {
+  max-width: 760px;
+  margin-bottom: 40px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.legal__title {
+  margin: 0 0 12px;
+  font-size: clamp(32px, 5vw, 48px);
+  line-height: 1.1;
+}
+
+.legal__updated {
+  margin: 0;
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.45);
+}
+
+.legal__content {
+  max-width: 760px;
+  font-size: 16px;
+  line-height: 1.7;
+  color: rgba(255, 255, 255, 0.75);
+
+  h2 {
+    margin: 40px 0 12px;
+    font-size: 20px;
+    color: var(--light-color);
+  }
+
+  p,
+  ul {
+    margin: 0 0 16px;
+  }
+
+  ul {
+    padding-left: 20px;
+  }
+
+  li + li {
+    margin-top: 6px;
+  }
+
+  strong {
+    color: var(--light-color);
+  }
+
+  a {
+    color: var(--light-color);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+
+    &:hover {
+      opacity: 0.7;
+    }
+  }
+}
+
+.legal__table-wrap {
+  overflow-x: auto;
+  margin-bottom: 16px;
+}
+
+.legal__table {
+  width: 100%;
+  min-width: 520px;
+  border-collapse: collapse;
+  font-size: 14px;
+
+  th,
+  td {
+    padding: 10px 12px;
+    text-align: left;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  th {
+    color: var(--light-color);
+    font-weight: 600;
+  }
+}
+
+.not-found {
+  padding: 120px 0 40px;
+  text-align: center;
+  color: var(--light-color);
+}
+
+.not-found__code {
+  margin: 0;
+  font-size: clamp(80px, 18vw, 160px);
+  font-weight: 700;
+  line-height: 1;
+  color: rgba(255, 255, 255, 0.12);
+}
+
+.not-found__title {
+  margin: 16px 0 12px;
+  font-size: 32px;
+}
+
+.not-found__text {
+  margin: 0 0 32px;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.not-found__link {
+  display: inline-block;
+  padding: 14px 28px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 999px;
+  color: var(--light-color);
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  font-size: 14px;
+  transition: background 0.3s, color 0.3s;
+
+  &:hover {
+    background: var(--light-color);
+    color: #000;
+  }
+}
+
+// mobile: section spacing is 1.5× smaller than on desktop
+@media (max-width: 768px) {
+  .legal {
+    padding-top: 54px; // desktop 80px
+  }
+
+  .not-found {
+    padding: 80px 0 26px; // desktop 120px 0 40px
+  }
+}

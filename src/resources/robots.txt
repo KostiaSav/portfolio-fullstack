@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /coming-soon.html
+Disallow: /404.html
+
+Sitemap: https://kostiasav.github.io/portfolio-fullstack/sitemap.xml

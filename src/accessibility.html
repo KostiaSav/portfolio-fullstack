@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en" class="page">
+  <!-- prettier-ignore -->
+  @include('partials/head.html', {
+    "title": "Accessibility — Kostiantyn Prodan",
+    "description": "Accessibility statement for this website.",
+    "robots": "index, follow",
+    "path": "accessibility.html"
+  })
+
+  <body class="page__body">
+    <div class="site-container">
+      @include('partials/header.html')
+      <main class="main">
+        <article class="legal">
+          <div class="container">
+            <header class="legal__header">
+              <h1 class="legal__title">Accessibility Statement</h1>
+              <p class="legal__updated">Last updated: November 12, 2026</p>
+            </header>
+
+            <div class="legal__content">
+              <p>
+                I want this website to be usable by everyone, regardless of
+                ability or the device they use.
+              </p>
+
+              <h2>1. What I do</h2>
+              <ul>
+                <li>Semantic HTML and a logical heading structure.</li>
+                <li>Keyboard navigation for all interactive elements.</li>
+                <li>Sufficient color contrast and readable font sizes.</li>
+                <li>Text alternatives for meaningful images.</li>
+                <li>Responsive layout that works on phones and tablets.</li>
+              </ul>
+
+              <h2>2. Standard</h2>
+              <p>
+                The website aims to meet the
+                <a
+                  href="https://www.w3.org/WAI/standards-guidelines/wcag/"
+                  target="_blank"
+                  rel="noopener"
+                  >WCAG 2.2</a
+                >
+                guidelines at level AA.
+              </p>
+
+              <h2>3. Known limitations</h2>
+              <p>
+                Some older projects and third-party embeds may not be fully
+                accessible. I am working on improving them.
+              </p>
+
+              <h2>4. Feedback</h2>
+              <p>
+                If you run into a barrier on this website, please let me know:
+                [your email] or the
+                <a href="index.html#contact">contact form</a>. I will try to
+                respond within [5 working days].
+              </p>
+            </div>
+          </div>
+        </article>
+      </main>
+      @include('partials/footer.html')
+    </div>
+  @include('partials/contact-modal.html')
+  </body>
+</html>

@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en" class="page">
+  <!-- prettier-ignore -->
+  @include('partials/head.html', {
+    "title": "Kostiantyn Prodan — Web Developer | WordPress & Front-end",
+    "description": "Freelance web developer: fast, responsive WordPress and custom websites, landing pages and e-commerce. See projects and prices.",
+    "robots": "index, follow",
+    "path": ""
+  })
+
+  <body class="page__body">
+    <div class="site-container">
+      @include('partials/header.html')
+      <main class="main">
+        @include('partials/hero.html')
+        @include('partials/projects-favorite.html')
+        @include('partials/pricing.html')
+      </main>
+      @include('partials/footer.html')
+      <!-- @include('html/h1.html') пример include -->
+    </div>
+    @include('partials/contact-modal.html')
+    @include('partials/schema.html')
+  </body>
+</html>

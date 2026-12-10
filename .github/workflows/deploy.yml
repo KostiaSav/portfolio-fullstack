@@ -1,5 +1,5 @@
-# Builds the site with gulp and publishes the "app" folder to GitHub Pages
-# on every push to main.
+# The site has moved to portfolio-fullstack.site.
+# This publishes only redirects from the old pages to the new ones.
 name: Deploy to GitHub Pages
 
 on:
@@ -20,22 +20,28 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 24
-          cache: npm
-
-      - name: Install dependencies
-        run: npm ci
-
-      - name: Build
-        run: npx gulp build
+      - name: Create redirects
+        run: |
+          mkdir redirects
+          make_page() {
+            url="https://portfolio-fullstack.site$2"
+            printf '<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Moved to portfolio-fullstack.site</title><link rel="canonical" href="%s"><meta http-equiv="refresh" content="0; url=%s"></head><body><a href="%s">This page has moved</a></body></html>' "$url" "$url" "$url" > "redirects/$1.html"
+          }
+          make_page index /
+          make_page 404 /
+          make_page about /about/
+          make_page projects /projects/
+          make_page freelance /services/
+          make_page contact /contact/
+          make_page coming-soon /
+          make_page privacy-policy /privacy-policy/
+          make_page terms-of-use /terms-of-use/
+          make_page cookie-policy /cookie-policy/
+          make_page accessibility /accessibility/
 
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: app
+          path: redirects
 
   deploy:
     needs: build

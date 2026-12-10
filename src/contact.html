@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en" class="page">
+  <!-- prettier-ignore -->
+  @include('partials/head.html', {
+    "title": "Contact — Kostiantyn Prodan",
+    "description": "Contact Kostiantyn Prodan, freelance web developer: email, Telegram, LinkedIn, Fiverr, Upwork and Freelancehunt.",
+    "robots": "index, follow",
+    "path": "contact.html"
+  })
+
+  <body class="page__body">
+    <div class="site-container">
+      @include('partials/header.html')
+      <main class="main">
+        <section class="inner-page">
+          <div class="container">
+            <header class="inner-page__header">
+              <p class="inner-page__label">Contact</p>
+              <h1 class="inner-page__title">
+                Tell me about
+                <span class="inner-page__accent">your project.</span>
+              </h1>
+              <p class="inner-page__text">
+                Write to me wherever it’s convenient. I usually reply within a
+                day.
+              </p>
+            </header>
+
+            <ul class="contacts__list">
+              <li>
+                <a class="contacts__link" href="mailto:prodan.konstantin.dev@gmail.com">
+                  <span class="contacts__name">Email</span>
+                  <span class="contacts__value">prodan.konstantin.dev@gmail.com</span>
+                </a>
+              </li>
+              <li>
+                <a class="contacts__link" href="https://t.me/developerKostya" target="_blank" rel="noopener">
+                  <span class="contacts__name">Telegram</span>
+                  <span class="contacts__value">@developerKostya</span>
+                </a>
+              </li>
+              <li>
+                <a class="contacts__link" href="https://www.linkedin.com/in/prodan-kostiantyn" target="_blank" rel="noopener">
+                  <span class="contacts__name">LinkedIn</span>
+                  <span class="contacts__value">prodan-kostiantyn</span>
+                </a>
+              </li>
+            </ul>
+
+            <div class="contacts__grid">
+              <section>
+                <h2 class="about__heading">Hire me on</h2>
+                <ul class="contacts__small">
+                  <li><a href="https://www.fiverr.com/kostya_prodan" target="_blank" rel="noopener">Fiverr</a></li>
+                  <li><a href="https://www.upwork.com/freelancers/~0104f494f7979e5f1f?mp_source=share" target="_blank" rel="noopener">Upwork</a></li>
+                  <li><a href="https://freelancehunt.com/freelancer/d4kostia.html" target="_blank" rel="noopener">Freelancehunt</a></li>
+                </ul>
+              </section>
+              <section>
+                <h2 class="about__heading">See my work on</h2>
+                <ul class="contacts__small">
+                  <li><a href="https://github.com/KostiaSav" target="_blank" rel="noopener">GitHub</a></li>
+                  <li><a href="https://www.behance.net/161b355f" target="_blank" rel="noopener">Behance</a></li>
+                </ul>
+              </section>
+              <section>
+                <h2 class="about__heading">Helpful to include</h2>
+                <ul class="contacts__tips">
+                  <li>What the website is for</li>
+                  <li>A design or examples you like</li>
+                  <li>Your deadline and budget</li>
+                </ul>
+              </section>
+            </div>
+          </div>
+        </section>
+      </main>
+      @include('partials/footer.html')
+    </div>
+    @include('partials/contact-modal.html')
+  </body>
+</html>

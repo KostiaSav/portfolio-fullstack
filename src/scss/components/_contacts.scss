@@ -1,0 +1,72 @@
+.contacts__list,
+.contacts__small,
+.contacts__tips {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.contacts__link {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 6px 24px;
+  padding: 28px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  color: var(--light-color);
+
+  &:hover .contacts__value {
+    text-decoration-color: currentcolor;
+  }
+}
+
+.contacts__name {
+  color: rgba(255, 255, 255, 0.55);
+}
+
+.contacts__value {
+  font-size: clamp(18px, 2.6vw, 32px);
+  overflow-wrap: anywhere;
+  text-decoration: underline;
+  text-decoration-color: rgba(255, 255, 255, 0.25);
+  text-underline-offset: 8px;
+  transition: text-decoration-color 0.3s;
+}
+
+.contacts__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 48px 32px;
+  margin-top: 96px;
+}
+
+.contacts__small a {
+  display: inline-block;
+  padding: 8px 0;
+  font-size: 17px;
+  color: rgba(255, 255, 255, 0.7);
+  transition: color 0.3s;
+
+  &:hover {
+    color: var(--light-color);
+  }
+}
+
+.contacts__tips li {
+  padding: 8px 0;
+  font-size: 17px;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+@media (max-width: 768px) {
+  .contacts__link {
+    flex-direction: column;
+    padding: 20px 0;
+  }
+
+  .contacts__grid {
+    grid-template-columns: 1fr;
+    margin-top: 64px; // desktop 96px
+  }
+}

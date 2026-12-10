@@ -36,6 +36,54 @@
   color: rgba(255, 255, 255, 0.55);
 }
 
+// tabs
+.pricing__tabs {
+  display: flex;
+  justify-content: center;
+  gap: 4px;
+  margin: 0 auto 48px;
+  padding: 4px;
+  width: fit-content;
+  max-width: 100%;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 999px;
+}
+
+.pricing__tab {
+  padding: 10px 20px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  font: inherit;
+  font-size: 13px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: rgba(255, 255, 255, 0.55);
+  cursor: pointer;
+  transition:
+    background 0.3s,
+    color 0.3s;
+
+  &:hover {
+    color: var(--light-color);
+  }
+
+  &[aria-selected='true'] {
+    background: var(--light-color);
+    color: #000;
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--light-color);
+    outline-offset: 2px;
+  }
+}
+
+.pricing__panel[hidden] {
+  display: none;
+}
+
 .pricing__grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -242,11 +290,29 @@
   .pricing-card {
     padding: 32px 24px;
   }
+
+  .pricing__tabs {
+    margin-bottom: 32px; // desktop 48px
+  }
+
+  .pricing__tabs {
+    width: 100%;
+  }
+
+  .pricing__tab {
+    flex: 1 1 0;
+    padding: 10px 8px;
+    font-size: 11px;
+    line-height: 1.3;
+    letter-spacing: 0.5px;
+    white-space: normal;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
   .pricing-card,
-  .pricing-card__btn {
+  .pricing-card__btn,
+  .pricing__tab {
     transition: none;
   }
 

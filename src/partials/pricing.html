@@ -12,70 +12,181 @@
       </p>
     </header>
 
-    <ul class="pricing__grid">
-      <li class="pricing-card">
-        <h3 class="pricing-card__name">Landing Page</h3>
-        <p class="pricing-card__desc">
-          One page that presents your product or service and turns visitors
-          into leads.
-        </p>
-        <p class="pricing-card__price">
-          <span class="pricing-card__from">from</span>
-          <span class="pricing-card__amount">$200</span>
-        </p>
-        <p class="pricing-card__time">5–7 days</p>
-        <ul class="pricing-card__list">
-          <li>Custom design or layout from your Figma</li>
-          <li>Responsive for all devices</li>
-          <li>Contact form and basic SEO</li>
-          <li>PageSpeed 90+</li>
-        </ul>
-        <a class="pricing-card__btn" href="#contact" data-contact-open>Discuss project</a>
-      </li>
+    <div class="pricing__tabs" role="tablist" aria-label="Service type" data-pricing-tabs>
+      <button class="pricing__tab" type="button" role="tab" id="pricing-tab-dev" aria-controls="pricing-panel-dev" aria-selected="true">Development</button>
+      <button class="pricing__tab" type="button" role="tab" id="pricing-tab-design" aria-controls="pricing-panel-design" aria-selected="false" tabindex="-1">Design</button>
+      <button class="pricing__tab" type="button" role="tab" id="pricing-tab-full" aria-controls="pricing-panel-full" aria-selected="false" tabindex="-1">Design + Development</button>
+    </div>
 
-      <li class="pricing-card pricing-card--featured">
-        <span class="pricing-card__badge">Most popular</span>
-        <h3 class="pricing-card__name">Business Website</h3>
-        <p class="pricing-card__desc">
-          A multi-page website on WordPress that you can easily update yourself.
-        </p>
-        <p class="pricing-card__price">
-          <span class="pricing-card__from">from</span>
-          <span class="pricing-card__amount">$500</span>
-        </p>
-        <p class="pricing-card__time">2–3 weeks</p>
-        <ul class="pricing-card__list">
-          <li>Up to 6 custom pages</li>
-          <li>WordPress + ACF admin panel</li>
-          <li>SEO-friendly structure</li>
-          <li>Multilingual setup on request</li>
-          <li>30 days of free support</li>
-        </ul>
-        <a class="pricing-card__btn pricing-card__btn--primary" href="#contact" data-contact-open>
-          Discuss project
-        </a>
-      </li>
+    <div class="pricing__panel" role="tabpanel" id="pricing-panel-dev" aria-labelledby="pricing-tab-dev">
+      <ul class="pricing__grid">
+          <li class="pricing-card">
+            <h3 class="pricing-card__name">Landing Page</h3>
+            <p class="pricing-card__desc">One page that presents your product or service and turns visitors into leads.</p>
+            <p class="pricing-card__price">
+              <span class="pricing-card__from">from</span>
+              <span class="pricing-card__amount">$200</span>
+            </p>
+            <p class="pricing-card__time">5–7 days</p>
+            <ul class="pricing-card__list">
+              <li>Layout from your Figma or design</li>
+              <li>Responsive for all devices</li>
+              <li>Contact form and basic SEO</li>
+              <li>PageSpeed 90+</li>
+            </ul>
+            <a class="pricing-card__btn" href="#contact" data-contact-open>Discuss project</a>
+          </li>
 
-      <li class="pricing-card">
-        <h3 class="pricing-card__name">Custom Project</h3>
-        <p class="pricing-card__desc">
-          E-commerce, web apps and complex websites built around your business
-          logic.
-        </p>
-        <p class="pricing-card__price">
-          <span class="pricing-card__from">from</span>
-          <span class="pricing-card__amount">$1,100</span>
-        </p>
-        <p class="pricing-card__time">from 4 weeks</p>
-        <ul class="pricing-card__list">
-          <li>Online store or custom functionality</li>
-          <li>Integrations: payments, CRM, APIs</li>
-          <li>Scalable architecture</li>
-          <li>Priority support</li>
-        </ul>
-        <a class="pricing-card__btn" href="#contact" data-contact-open>Discuss project</a>
-      </li>
-    </ul>
+          <li class="pricing-card pricing-card--featured">
+            <span class="pricing-card__badge">Most popular</span>
+            <h3 class="pricing-card__name">Business Website</h3>
+            <p class="pricing-card__desc">A multi-page website on WordPress that you can easily update yourself.</p>
+            <p class="pricing-card__price">
+              <span class="pricing-card__from">from</span>
+              <span class="pricing-card__amount">$500</span>
+            </p>
+            <p class="pricing-card__time">2–3 weeks</p>
+            <ul class="pricing-card__list">
+              <li>Up to 6 custom pages</li>
+              <li>WordPress + ACF admin panel</li>
+              <li>SEO-friendly structure</li>
+              <li>Multilingual setup on request</li>
+              <li>30 days of free support</li>
+            </ul>
+            <a class="pricing-card__btn pricing-card__btn--primary" href="#contact" data-contact-open>Discuss project</a>
+          </li>
+
+          <li class="pricing-card">
+            <h3 class="pricing-card__name">Custom Project</h3>
+            <p class="pricing-card__desc">E-commerce, web apps and complex websites built around your business logic.</p>
+            <p class="pricing-card__price">
+              <span class="pricing-card__from">from</span>
+              <span class="pricing-card__amount">$1,100</span>
+            </p>
+            <p class="pricing-card__time">from 4 weeks</p>
+            <ul class="pricing-card__list">
+              <li>Online store or custom functionality</li>
+              <li>Integrations: payments, CRM, APIs</li>
+              <li>Scalable architecture</li>
+              <li>Priority support</li>
+            </ul>
+            <a class="pricing-card__btn" href="#contact" data-contact-open>Discuss project</a>
+          </li>
+      </ul>
+    </div>
+
+    <div class="pricing__panel" role="tabpanel" id="pricing-panel-design" aria-labelledby="pricing-tab-design" hidden>
+      <ul class="pricing__grid">
+          <li class="pricing-card">
+            <h3 class="pricing-card__name">Landing Page Design</h3>
+            <p class="pricing-card__desc">A clean, conversion-focused design for one page, ready for development.</p>
+            <p class="pricing-card__price">
+              <span class="pricing-card__from">from</span>
+              <span class="pricing-card__amount">$250</span>
+            </p>
+            <p class="pricing-card__time">3–5 days</p>
+            <ul class="pricing-card__list">
+              <li>Desktop and mobile layouts in Figma</li>
+              <li>Structure built around your offer</li>
+              <li>2 rounds of revisions</li>
+              <li>Developer-ready file</li>
+            </ul>
+            <a class="pricing-card__btn" href="#contact" data-contact-open>Discuss project</a>
+          </li>
+
+          <li class="pricing-card pricing-card--featured">
+            <span class="pricing-card__badge">Most popular</span>
+            <h3 class="pricing-card__name">Website Design</h3>
+            <p class="pricing-card__desc">A complete design for a multi-page business website.</p>
+            <p class="pricing-card__price">
+              <span class="pricing-card__from">from</span>
+              <span class="pricing-card__amount">$600</span>
+            </p>
+            <p class="pricing-card__time">1–2 weeks</p>
+            <ul class="pricing-card__list">
+              <li>Up to 6 page designs</li>
+              <li>Desktop and mobile layouts</li>
+              <li>UI kit: colors, fonts, buttons</li>
+              <li>3 rounds of revisions</li>
+            </ul>
+            <a class="pricing-card__btn pricing-card__btn--primary" href="#contact" data-contact-open>Discuss project</a>
+          </li>
+
+          <li class="pricing-card">
+            <h3 class="pricing-card__name">Design System</h3>
+            <p class="pricing-card__desc">A scalable design for large websites, online stores and web apps.</p>
+            <p class="pricing-card__price">
+              <span class="pricing-card__from">from</span>
+              <span class="pricing-card__amount">$900</span>
+            </p>
+            <p class="pricing-card__time">from 3 weeks</p>
+            <ul class="pricing-card__list">
+              <li>Unlimited page templates</li>
+              <li>Component library in Figma</li>
+              <li>Interactive prototype</li>
+              <li>Unlimited revisions during the project</li>
+            </ul>
+            <a class="pricing-card__btn" href="#contact" data-contact-open>Discuss project</a>
+          </li>
+      </ul>
+    </div>
+
+    <div class="pricing__panel" role="tabpanel" id="pricing-panel-full" aria-labelledby="pricing-tab-full" hidden>
+      <ul class="pricing__grid">
+          <li class="pricing-card">
+            <h3 class="pricing-card__name">Landing Page</h3>
+            <p class="pricing-card__desc">Design and development of one page, from idea to launch.</p>
+            <p class="pricing-card__price">
+              <span class="pricing-card__from">from</span>
+              <span class="pricing-card__amount">$400</span>
+            </p>
+            <p class="pricing-card__time">1–2 weeks</p>
+            <ul class="pricing-card__list">
+              <li>Custom design in Figma</li>
+              <li>Responsive development</li>
+              <li>Contact form and basic SEO</li>
+              <li>PageSpeed 90+</li>
+            </ul>
+            <a class="pricing-card__btn" href="#contact" data-contact-open>Discuss project</a>
+          </li>
+
+          <li class="pricing-card pricing-card--featured">
+            <span class="pricing-card__badge">Most popular</span>
+            <h3 class="pricing-card__name">Business Website</h3>
+            <p class="pricing-card__desc">A designed and developed WordPress website you can update yourself.</p>
+            <p class="pricing-card__price">
+              <span class="pricing-card__from">from</span>
+              <span class="pricing-card__amount">$1,000</span>
+            </p>
+            <p class="pricing-card__time">3–4 weeks</p>
+            <ul class="pricing-card__list">
+              <li>Up to 6 custom pages</li>
+              <li>Custom design + WordPress + ACF</li>
+              <li>SEO-friendly structure</li>
+              <li>Multilingual setup on request</li>
+              <li>30 days of free support</li>
+            </ul>
+            <a class="pricing-card__btn pricing-card__btn--primary" href="#contact" data-contact-open>Discuss project</a>
+          </li>
+
+          <li class="pricing-card">
+            <h3 class="pricing-card__name">Custom Project</h3>
+            <p class="pricing-card__desc">E-commerce or a web app, designed and built around your business logic.</p>
+            <p class="pricing-card__price">
+              <span class="pricing-card__from">from</span>
+              <span class="pricing-card__amount">$1,800</span>
+            </p>
+            <p class="pricing-card__time">from 6 weeks</p>
+            <ul class="pricing-card__list">
+              <li>Design system in Figma</li>
+              <li>Online store or custom functionality</li>
+              <li>Integrations: payments, CRM, APIs</li>
+              <li>Priority support</li>
+            </ul>
+            <a class="pricing-card__btn" href="#contact" data-contact-open>Discuss project</a>
+          </li>
+      </ul>
+    </div>
 
     <p class="pricing__note">
       Need edits or support for an existing website? Hourly rate —

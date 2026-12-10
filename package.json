@@ -15,7 +15,7 @@
     "backend": "gulp backend",
     "zip": "gulp zip --build"
   },
-  "author": "MaxGraph",
+  "author": "Prodan Kostyantin",
   "license": "ISC",
   "devDependencies": {
     "@babel/core": "^7.24.4",

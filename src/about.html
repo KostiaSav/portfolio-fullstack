@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en" class="page">
+  <!-- prettier-ignore -->
+  @include('partials/head.html', {
+    "title": "About — Kostiantyn Prodan",
+    "description": "Kostiantyn Prodan is a front-end developer and freelancer working with WordPress, React and Next.js.",
+    "robots": "index, follow",
+    "path": "about.html"
+  })
+
+  <body class="page__body">
+    <div class="site-container">
+      @include('partials/header.html')
+      <main class="main">
+        <section class="inner-page">
+          <div class="container">
+            <header class="inner-page__header">
+              <p class="inner-page__label">About me</p>
+              <h1 class="inner-page__title">
+                Hi, I’m Kostya,
+                <span class="inner-page__accent">a front-end developer.</span>
+              </h1>
+              <p class="inner-page__text">
+                I’m a freelance web developer based in Constanța, Romania. I
+                build responsive websites and web apps for clients around the
+                world.
+              </p>
+            </header>
+
+            <ul class="about__stats">
+              <li><strong>2020</strong> On GitHub since</li>
+              <li><strong>40+</strong> Public repositories</li>
+              <li><strong>14</strong> Projects on this website</li>
+            </ul>
+
+            <div class="about__grid">
+              <section>
+                <h2 class="about__heading">My story</h2>
+                <p>
+                  I’m self-taught and still enjoy learning new technologies. I
+                  started with plain HTML and CSS pages, then moved on to
+                  JavaScript, React and custom WordPress websites.
+                </p>
+                <p>
+                  Alongside client work I studied Computer Science at the Odesa
+                  National Academy of Food Technologies. Algorithm theory is a
+                  long-standing interest: it helps me solve complex problems and
+                  write efficient code.
+                </p>
+                <p>
+                  My projects speak to audiences in Canada, the USA, Israel, the
+                  Netherlands and Ukraine, often in several languages at once.
+                </p>
+              </section>
+
+              <section>
+                <h2 class="about__heading">What I work with</h2>
+                <dl class="about__skills">
+                  <div class="about__skill">
+                    <dt>Front-end</dt>
+                    <dd>HTML, CSS / SCSS, JavaScript, TypeScript</dd>
+                  </div>
+                  <div class="about__skill">
+                    <dt>Frameworks</dt>
+                    <dd>React, Next.js, Node.js</dd>
+                  </div>
+                  <div class="about__skill">
+                    <dt>CMS</dt>
+                    <dd>WordPress, ACF</dd>
+                  </div>
+                </dl>
+              </section>
+            </div>
+
+            <div class="inner-page__cta">
+              <h2 class="inner-page__cta-title">Let’s build something together</h2>
+              <a class="hero__btn hero__btn--primary" href="projects.html">View projects</a>
+              <a class="hero__btn" href="#contact" data-contact-open>Get in touch</a>
+            </div>
+          </div>
+        </section>
+      </main>
+      @include('partials/footer.html')
+    </div>
+    @include('partials/contact-modal.html')
+  </body>
+</html>
